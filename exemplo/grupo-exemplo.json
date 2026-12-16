@@ -1,0 +1,149 @@
+{
+  "grupo": "Turma do mutirão",
+  "semana_inicio": "2026-12-14",
+  "janela": {
+    "inicio": "08:00",
+    "fim": "20:00"
+  },
+  "duracao_min": 60,
+  "pessoas": [
+    {
+      "nome": "lia",
+      "ocupados": [
+        {
+          "dia": 0,
+          "inicio": "09:00",
+          "fim": "12:00",
+          "titulo": "trabalho"
+        },
+        {
+          "dia": 2,
+          "inicio": "14:00",
+          "fim": "18:00",
+          "titulo": "aula"
+        },
+        {
+          "dia": 5,
+          "inicio": "08:00",
+          "fim": "10:00",
+          "titulo": "feira"
+        }
+      ]
+    },
+    {
+      "nome": "rafa",
+      "ocupados": [
+        {
+          "dia": 0,
+          "inicio": "08:00",
+          "fim": "17:00",
+          "titulo": "trabalho"
+        },
+        {
+          "dia": 1,
+          "inicio": "08:00",
+          "fim": "17:00",
+          "titulo": "trabalho"
+        },
+        {
+          "dia": 5,
+          "inicio": "12:00",
+          "fim": "18:00",
+          "titulo": "jogo"
+        }
+      ]
+    },
+    {
+      "nome": "gabi",
+      "ocupados": [
+        {
+          "dia": 1,
+          "inicio": "10:00",
+          "fim": "12:00",
+          "titulo": "dentista"
+        },
+        {
+          "dia": 3,
+          "inicio": "09:00",
+          "fim": "11:00",
+          "titulo": "curso"
+        },
+        {
+          "dia": 5,
+          "inicio": "08:00",
+          "fim": "12:00",
+          "titulo": "plantão"
+        }
+      ]
+    },
+    {
+      "nome": "bento",
+      "ocupados": [
+        {
+          "dia": 2,
+          "inicio": "08:00",
+          "fim": "12:00",
+          "titulo": "trabalho"
+        },
+        {
+          "dia": 4,
+          "inicio": "13:00",
+          "fim": "19:00",
+          "titulo": "trabalho"
+        }
+      ]
+    },
+    {
+      "nome": "seu antonio",
+      "ocupados": [
+        {
+          "dia": 0,
+          "inicio": "07:00",
+          "fim": "09:00",
+          "titulo": "padaria"
+        },
+        {
+          "dia": 6,
+          "inicio": "10:00",
+          "fim": "12:00",
+          "titulo": "missa"
+        }
+      ]
+    }
+  ],
+  "eventos": [
+    {
+      "titulo": "Reunião do mutirão",
+      "dia": 5,
+      "inicio": "10:00",
+      "fim": "11:00",
+      "participantes": [
+        "lia",
+        "rafa",
+        "gabi",
+        "bento"
+      ]
+    },
+    {
+      "titulo": "Pintura dos bancos",
+      "dia": 5,
+      "inicio": "14:00",
+      "fim": "16:00",
+      "participantes": [
+        "lia",
+        "bento",
+        "seu antonio"
+      ]
+    },
+    {
+      "titulo": "Entrega das mudas (token=exemplo-secreto-5)",
+      "dia": 4,
+      "inicio": "10:00",
+      "fim": "11:00",
+      "participantes": [
+        "lia",
+        "gabi"
+      ]
+    }
+  ]
+}
